@@ -1,6 +1,7 @@
 .header {
   display: flex;
   flex-wrap: wrap;
+  height: 96px;
   gap: 20px;
   justify-content: space-between;
   align-items: center;
