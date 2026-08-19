@@ -6,12 +6,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="preload" href="./css/style.css" as="style">
   <link rel="stylesheet" href="./css/style.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:wght@400;600&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <script>
+    document.documentElement.classList.add('js');
+  </script>
 </head>
 
 <body id="seguros">
@@ -38,7 +43,7 @@
     </div>
   
     <div class="seguros container">
-      <div class="seguros-item">
+      <div class="seguros-item fadeInLeft" data-anime="200">
         <h3 class="font-1-xl cor-6">PRATA</h3>
         <span class="font-1-xl cor-0">R$ 199 <span class="font-1-xs cor-6">mensal</span></span>
         <ul class="font-2-m cor-0">
@@ -47,9 +52,9 @@
           <li>Suporte 08h às 18h</li>
           <li>Cobertura estadual</li>
         </ul>
-        <a href="./orcamento.html" class="botao secundario">Inscreva-se</a>
+        <a href="./orcamento.html?tipo=seguro&produto=prata" class="botao secundario">Inscreva-se</a>
       </div>
-      <div class="seguros-item">
+      <div class="seguros-item fadeInRight" data-anime="200">
         <h3 class="font-1-xl cor-p1">OURO</h3>
         <span class="font-1-xl cor-0">R$ 299 <span class="font-1-xs cor-6">mensal</span></span>
         <ul class="font-2-m cor-0">
@@ -60,7 +65,7 @@
           <li>Desconto em parceiros</li>
           <li>Acesso ao Clube Bikcraft</li>
         </ul>
-        <a href="./orcamento.html" class="botao">Inscreva-se</a>
+        <a href="./orcamento.html?tipo=seguro&produto=ouro" class="botao">Inscreva-se</a>
       </div>
     </div>
   </main>
@@ -120,32 +125,32 @@
 
       <dl>
         <div>
-          <dt class="font-1-mb">Qual forma de pagamento vocês aceitam?</dt>
-          <dd class="font-2-s cor-9">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>
+          <dt><button class="font-1-mb" aria-expanded="true" aria-controls="pergunta1">Qual forma de pagamento vocês aceitam?</button></button></dt>
+          <dd class="font-2-s cor-9 ativo" id="pergunta1">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>
         </div>
         <div>
-          <dt class="font-1-mb">Como posso entrar em contato?</dt>
-          <dd class="font-2-s cor-9">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
+          <dt><button class="font-1-mb" aria-expanded="false" aria-controls="pergunta2">Como posso entrar em contato?</button></dt>
+          <dd class="font-2-s cor-9" id="pergunta2">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
         </div>
         <div>
-          <dt class="font-1-mb">Vocês possuem algum desconto?</dt>
-          <dd class="font-2-s cor-9">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
+          <dt><button class="font-1-mb" aria-expanded="false" aria-controls="pergunta3">Vocês possuem algum desconto?</button></dt>
+          <dd class="font-2-s cor-9" id="pergunta3">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
         </div>
         <div>
-          <dt class="font-1-mb">Qual a garantia que possuem?</dt>
-          <dd class="font-2-s cor-9">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
+          <dt><button class="font-1-mb" aria-expanded="false" aria-controls="pergunta4">Qual a garantia que possuem?</button></dt>
+          <dd class="font-2-s cor-9" id="pergunta4">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
         </div>
         <div>
-          <dt class="font-1-mb">Posso parcelar em boleto?</dt>
-          <dd class="font-2-s cor-9">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
+          <dt><button class="font-1-mb" aria-expanded="false" aria-controls="pergunta5">Posso parcelar em boleto?</button></dt>
+          <dd class="font-2-s cor-9" id="pergunta5">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
         </div>
         <div>
-          <dt class="font-1-mb">Quantas trocas posso fazer ao ano?</dt>
-          <dd class="font-2-s cor-9">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
+          <dt><button class="font-1-mb" aria-expanded="false" aria-controls="pergunta6">Quantas trocas posso fazer ao ano?</button></dt>
+          <dd class="font-2-s cor-9" id="pergunta6">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
         </div>
         <div>
-          <dt class="font-1-mb">Qual Bikcraft devo escolher para o meu tamanho?</dt>
-          <dd class="font-2-s cor-9">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
+          <dt><button class="font-1-mb" aria-expanded="false" aria-controls="pergunta7">Qual Bikcraft devo escolher para o meu tamanho?</button></dt>
+          <dd class="font-2-s cor-9" id="pergunta7">Aceitamos cartões de crédito com as bandeiras: Visa, Mastercard, ELO e American Express. Para pagamentos à vista também aceitamos PIX e boleto através do PagSeguro.</dd>          
         </div>
       </dl>
   </article>
@@ -187,6 +192,8 @@
       <p class="font-2-m cor-6 footer-copy">Bikcraft © Alguns direitos reservados.</p>
     </div>
   </footer>
+  <script src="./js/plugins/simple-anime.js"></script>
+  <script src="./js/script.js"></script>
 </body>
 
 </html>
